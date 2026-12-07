@@ -33,7 +33,7 @@
 
 - [Proje Hakkında](#proje-hakkinda)
 - [Canlı Demo](#canli-demo)
-- [Proje Görselleri](#proje-gorselleri)
+- [Ekran Görüntüleri](#ekran-goruntuleri)
 - [Öne Çıkan Özellikler](#one-cikan-ozellikler)
 - [Kullanılan Teknolojiler](#kullanilan-teknolojiler)
 - [Sistem Mimarisi](#sistem-mimarisi)
@@ -64,21 +64,64 @@ Proje GitHub Pages üzerinde yayınlanmaktadır. Web sitesini tarayıcıda gör�
 
 Kaynak kodları ve proje dosyaları: [GitHub Repository](https://github.com/burakucar7134-source/rotamarmara-turizm)
 
-## Proje Görselleri
+## Ekran Görüntüleri
 
-Aşağıdaki görseller proje içerisinde kullanılan turizm ve destinasyon görsellerinden seçilmiştir. Bunlar tarayıcı ekran görüntüsü değil, projenin `img/` klasöründe bulunan görsel varlıklardır.
+Bu galeri, RotaMarmara Turizm web sitesinin gerçek arayüzünden alınan ekran görüntülerini içerir. Web sitesinin kendi fotoğraf varlıkları yerine, sayfaların ve işlevlerin nasıl göründüğünü gösteren bu görüntüler kullanılmıştır.
 
-<p align="center">
-  <img src="img/carousel-2.jpg" alt="Doğa yürüyüşü ve turizm görseli" width="32%">
-  <img src="img/explore-tour-1.jpg" alt="Destinasyon ve gezi görseli" width="32%">
-  <img src="img/packages-1.jpg" alt="Tatil ve tur paketi görseli" width="32%">
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Ana Sayfa</strong><br>
+      <img src="screenshots/homepage.png" alt="RotaMarmara ana sayfa" width="420">
+    </td>
+    <td align="center" width="50%">
+      <strong>Tur Paketleri</strong><br>
+      <img src="screenshots/tour-packages.png" alt="Tur paketleri sayfası" width="420">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Tur Detayı</strong><br>
+      <img src="screenshots/tour-detail.png" alt="Tur detay sayfası" width="420">
+    </td>
+    <td align="center">
+      <strong>Duyurular</strong><br>
+      <img src="screenshots/announcements.png" alt="Duyurular sayfası" width="420">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Hakkımızda</strong><br>
+      <img src="screenshots/about.png" alt="Hakkımızda sayfası" width="420">
+    </td>
+    <td align="center">
+      <strong>İletişim</strong><br>
+      <img src="screenshots/contact.png" alt="İletişim sayfası" width="420">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>İstatistikler</strong><br>
+      <img src="screenshots/statistics.png" alt="İstatistikler sayfası" width="420">
+    </td>
+    <td align="center">
+      <strong>Misafir Yorumları</strong><br>
+      <img src="screenshots/testimonials.png" alt="Misafir yorumları bölümü" width="420">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Ön Kayıt Formu</strong><br>
+      <img src="screenshots/preregistration-form.png" alt="Ön kayıt formu" width="420">
+    </td>
+    <td align="center">
+      <strong>Yönetim Paneli</strong><br>
+      <img src="screenshots/admin-panel.png" alt="Demo yönetim paneli" width="420">
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="img/destination-1.jpg" alt="Şehir destinasyonu" width="32%">
-  <img src="img/gallery-1.jpg" alt="Şehir ve gezi galerisi" width="32%">
-  <img src="img/carousel-3.jpg" alt="Seyahat deneyimi" width="32%">
-</p>
+> Görsellerin görünmesi için PNG dosyalarını depo kök dizinindeki `screenshots/` klasörüne, yukarıdaki dosya adlarıyla ekleyin.
 
 ## Öne Çıkan Özellikler
 
@@ -243,6 +286,17 @@ rotamarmara-turizm/
 ├── js/
 │   └── main.js
 ├── img/                 # Tur, destinasyon ve arayüz görselleri
+├── screenshots/        # README için web sitesi ekran görüntüleri
+│   ├── homepage.png
+│   ├── announcements.png
+│   ├── about.png
+│   ├── contact.png
+│   ├── statistics.png
+│   ├── testimonials.png
+│   ├── preregistration-form.png
+│   ├── tour-detail.png
+│   ├── tour-packages.png
+│   └── admin-panel.png
 ├── lib/                 # Easing, Lightbox, Owl Carousel ve Waypoints
 ├── dosyalar/            # Kampanya kataloğu ve vize evrak PDF'leri
 ├── scss/                # Bootstrap SCSS kaynakları
