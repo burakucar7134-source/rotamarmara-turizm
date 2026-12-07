@@ -13,6 +13,15 @@
 </p>
 
 <p>
+  <a href="https://burakucar7134-source.github.io/rotamarmara-turizm/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Siteyi_Ziyaret_Et-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Canlı Demo">
+  </a>
+  <a href="https://github.com/burakucar7134-source/rotamarmara-turizm">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository">
+  </a>
+</p>
+
+<p>
   <strong>RotaMarmara Turizm</strong>; tur paketlerini, seyahat hizmetlerini, kampanya ve duyuruları tanıtmak için geliştirilmiş statik web projesidir.
 </p>
 
@@ -23,6 +32,7 @@
 ## İçindekiler
 
 - [Proje Hakkında](#proje-hakkinda)
+- [Canlı Demo](#canli-demo)
 - [Proje Görselleri](#proje-gorselleri)
 - [Öne Çıkan Özellikler](#one-cikan-ozellikler)
 - [Kullanılan Teknolojiler](#kullanilan-teknolojiler)
@@ -45,6 +55,14 @@
 RotaMarmara Turizm, Kocaeli ve Marmara Bölgesi odağında kurgulanmış örnek bir seyahat acentası web sitesidir. Kullanıcıların tur seçeneklerini inceleyebilmesi, hizmet birimleri hakkında bilgi alabilmesi, duyuruları görüntüleyebilmesi ve iletişim/ön rezervasyon formlarını deneyebilmesi amaçlanmıştır.
 
 Proje, **HTML5, CSS3 ve JavaScript ile hazırlanmış bir frontend prototipidir.** Gerçek bir sunucu, API veya veritabanı bağlantısı içermez. Bu nedenle rezervasyon ve iletişim işlemleri gerçek kayıt oluşturmaz; arayüz etkileşimini göstermek amacıyla hazırlanmıştır.
+
+## Canlı Demo
+
+Proje GitHub Pages üzerinde yayınlanmaktadır. Web sitesini tarayıcıda görüntülemek için aşağıdaki bağlantıyı kullanabilirsiniz:
+
+**[RotaMarmara Turizm – Canlı Web Sitesi](https://burakucar7134-source.github.io/rotamarmara-turizm/)**
+
+Kaynak kodları ve proje dosyaları: [GitHub Repository](https://github.com/burakucar7134-source/rotamarmara-turizm)
 
 ## Proje Görselleri
 
@@ -202,8 +220,9 @@ Paneldeki işlemler sayfa üzerindeki HTML elemanlarını JavaScript ile değiş
 ## Proje Dosya Yapısı
 
 ```text
-travela-v1.0.0/
+rotamarmara-turizm/
 ├── index.html
+├── 404.html
 ├── hakkimizda.html
 ├── misyon-vizyon.html
 ├── yurt-ici-turlar.html
@@ -239,15 +258,13 @@ Proje statik HTML/CSS/JavaScript dosyalarından oluştuğu için Node.js, `npm i
 ### 1. Depoyu klonlayın
 
 ```bash
-git clone https://github.com/KULLANICI-ADI/REPO-ADI.git
+git clone https://github.com/burakucar7134-source/rotamarmara-turizm.git
 ```
-
-`KULLANICI-ADI` ve `REPO-ADI` alanlarını kendi GitHub kullanıcı adınız ve depo adınızla değiştirin.
 
 ### 2. Proje klasörüne girin
 
 ```bash
-cd REPO-ADI/travela-v1.0.0
+cd rotamarmara-turizm
 ```
 
 ### 3. Yerel sunucuyu başlatın
