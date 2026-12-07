@@ -31,22 +31,31 @@
 
 ## İçindekiler
 
+<<<<<<< HEAD:README (2).md
 - [Proje Hakkında](#proje-hakkinda)
 - [Canlı Demo](#canli-demo)
 - [Ekran Görüntüleri](#ekran-goruntuleri)
 - [Öne Çıkan Özellikler](#one-cikan-ozellikler)
 - [Kullanılan Teknolojiler](#kullanilan-teknolojiler)
+=======
+- [Proje Hakkında](#proje-hakkında)
+- [Canlı Demo](#canlı-demo)
+- [Ekran Görüntüleri](#ekran-görüntüleri)
+- [Proje Görselleri](#proje-görselleri)
+- [Öne Çıkan Özellikler](#öne-çıkan-özellikler)
+- [Kullanılan Teknolojiler](#kullanılan-teknolojiler)
+>>>>>>> 8dc562d8fbb037c77d70433512908a162812eb15:README.md
 - [Sistem Mimarisi](#sistem-mimarisi)
-- [Sayfa ve Navigasyon Akışı](#sayfa-ve-navigasyon-akisi)
-- [Form İşleyişi](#form-isleyisi)
-- [Yönetim Paneli Akışı](#yonetim-paneli-akisi)
-- [Proje Dosya Yapısı](#proje-dosya-yapisi)
-- [Kurulum ve Çalıştırma](#kurulum-ve-calistirma)
-- [Demo Yönetim Paneli](#demo-yonetim-paneli)
-- [Bilinen Sınırlamalar](#bilinen-sinirlamalar)
-- [Geliştirme Yol Haritası](#gelistirme-yol-haritasi)
-- [Lisans ve Atıflar](#lisans-ve-atiflar)
-- [Geliştirici](#gelistirici)
+- [Sayfa ve Navigasyon Akışı](#sayfa-ve-navigasyon-akışı)
+- [Form İşleyişi](#form-i̇şleyişi)
+- [Yönetim Paneli Akışı](#yönetim-paneli-akışı)
+- [Proje Dosya Yapısı](#proje-dosya-yapısı)
+- [Kurulum ve Çalıştırma](#kurulum-ve-çalıştırma)
+- [Demo Yönetim Paneli](#demo-yönetim-paneli)
+- [Bilinen Sınırlamalar](#bilinen-sınırlamalar)
+- [Geliştirme Yol Haritası](#geliştirme-yol-haritasi)
+- [Lisans ve Atıflar](#lisans-ve-atıflar)
+- [Geliştirici](#geliştirici)
 
 ---
 
@@ -65,6 +74,68 @@ Proje GitHub Pages üzerinde yayınlanmaktadır. Web sitesini tarayıcıda gör�
 Kaynak kodları ve proje dosyaları: [GitHub Repository](https://github.com/burakucar7134-source/rotamarmara-turizm)
 
 ## Ekran Görüntüleri
+<<<<<<< HEAD:README (2).md
+=======
+
+Aşağıdaki ekran görüntüleri, web sitesinin farklı sayfalarını ve arayüz özelliklerini göstermektedir.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Ana Sayfa</strong><br>
+      <img src="screenshots/homepage.png" alt="RotaMarmara ana sayfa" width="420">
+    </td>
+    <td align="center" width="50%">
+      <strong>Tur Paketleri</strong><br>
+      <img src="screenshots/tour-packages.png" alt="Tur paketleri sayfası" width="420">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Tur Detayı</strong><br>
+      <img src="screenshots/tour-detail.png" alt="Tur detay sayfası" width="420">
+    </td>
+    <td align="center">
+      <strong>Duyurular</strong><br>
+      <img src="screenshots/announcements.png" alt="Duyurular sayfası" width="420">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Hakkımızda</strong><br>
+      <img src="screenshots/about.png" alt="Hakkımızda sayfası" width="420">
+    </td>
+    <td align="center">
+      <strong>İletişim</strong><br>
+      <img src="screenshots/contact.png" alt="İletişim sayfası" width="420">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>İstatistikler</strong><br>
+      <img src="screenshots/statistics.png" alt="İstatistikler sayfası" width="420">
+    </td>
+    <td align="center">
+      <strong>Misafir Yorumları</strong><br>
+      <img src="screenshots/testimonials.png" alt="Misafir yorumları bölümü" width="420">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Ön Kayıt Formu</strong><br>
+      <img src="screenshots/preregistration-form.png" alt="Ön kayıt formu" width="420">
+    </td>
+    <td align="center">
+      <strong>Yönetim Paneli</strong><br>
+      <img src="screenshots/admin-panel.png" alt="Demo yönetim paneli" width="420">
+    </td>
+  </tr>
+</table>
+
+> Görsellerin görünmesi için PNG dosyalarını depo kök dizinindeki `screenshots/` klasörüne, yukarıdaki dosya adlarıyla ekleyin.
+
+## Proje Görselleri
+>>>>>>> 8dc562d8fbb037c77d70433512908a162812eb15:README.md
 
 Bu galeri, RotaMarmara Turizm web sitesinin gerçek arayüzünden alınan ekran görüntülerini içerir. Web sitesinin kendi fotoğraf varlıkları yerine, sayfaların ve işlevlerin nasıl göründüğünü gösteren bu görüntüler kullanılmıştır.
 
@@ -243,7 +314,7 @@ Bu akış gerçek rezervasyon veya mesaj iletimi anlamına gelmez. Form verileri
 
 ## Yönetim Paneli Akışı
 
-`admin/index.html` dosyasında demo giriş ekranı ve giriş sonrasında görünen bir yönetim paneli arayüzü bulunmaktadır.
+`admin/index.html` dosasında demo giriş ekranı ve giriş sonrasında görünen bir yönetim paneli arayüzü bulunmaktadır.
 
 ```mermaid
 flowchart TD
@@ -287,6 +358,7 @@ rotamarmara-turizm/
 │   └── main.js
 ├── img/                 # Tur, destinasyon ve arayüz görselleri
 ├── screenshots/        # README için web sitesi ekran görüntüleri
+<<<<<<< HEAD:README (2).md
 │   ├── homepage.png
 │   ├── announcements.png
 │   ├── about.png
@@ -297,6 +369,8 @@ rotamarmara-turizm/
 │   ├── tour-detail.png
 │   ├── tour-packages.png
 │   └── admin-panel.png
+=======
+>>>>>>> 8dc562d8fbb037c77d70433512908a162812eb15:README.md
 ├── lib/                 # Easing, Lightbox, Owl Carousel ve Waypoints
 ├── dosyalar/            # Kampanya kataloğu ve vize evrak PDF'leri
 ├── scss/                # Bootstrap SCSS kaynakları
