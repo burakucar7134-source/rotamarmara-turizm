@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <title>Yönetim Paneli (Admin) | RotaMarmara Turizm</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f4f6f9;
+            font-family: 'Roboto', sans-serif;
+        }
+        .login-wrapper {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .sidebar {
+            min-height: 100vh;
+            background-color: #13357B;
+            color: #fff;
+        }
+        .sidebar a {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+            padding: 12px 20px;
+            display: block;
+            border-radius: 8px;
+            margin-bottom: 6px;
+            transition: 0.2s;
+        }
+        .sidebar a:hover, .sidebar a.active {
+            background-color: rgba(255, 255, 255, 0.15);
+            color: #fff;
+        }
+        .stat-card {
+            border-left: 4px solid #13357B;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Giriş (Login) Ekranı -->
+    <div id="loginEkrani" class="container login-wrapper">
+        <div class="card shadow-sm border-0 p-4" style="max-width: 420px; width: 100%;">
+            <div class="text-center mb-4">
+                <h3 class="text-primary fw-bold"><i class="fa fa-map-marker-alt me-2"></i>RotaMarmara</h3>
+                <p class="text-muted mb-0">Kurumsal Yönetim Paneli Girişi</p>
+            </div>
+            <div id="loginHata" class="alert alert-danger py-2 small" style="display: none;">Kullanıcı adı veya şifre hatalı!</div>
+            <form id="adminLoginForm">
+                <div class="mb-3">
+                    <label class="form-label">Yönetici Kullanıcı Adı</label>
+                    <input type="text" id="adminUser" class="form-control" value="admin" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Şifre</label>
+                    <input type="password" id="adminPass" class="form-control" value="12345" required>
+                </div>
+                <div class="alert alert-info py-2 small">
+                    <strong>Demo Giriş Bilgileri:</strong> Kullanıcı: <code>admin</code> | Şifre: <code>12345</code>
+                </div>
+                <button type="button" id="girisButonu" class="btn btn-primary w-100 py-2 rounded-pill">Panele Giriş Yap</button>
+                <a href="../index.html" class="btn btn-outline-secondary w-100 py-2 rounded-pill mt-2">Ana Sayfaya Dön</a>
+            </form>
+        </div>
+    </div>
+
+    <!-- Yönetim Paneli (Dashboard) -->
+    <div id="dashboardEkrani" class="container-fluid" style="display: none;">
+        <div class="row">
+            <!-- Sol Menü (Sidebar) -->
+            <div class="col-md-3 col-lg-2 sidebar p-3">
+                <h4 class="text-white fw-bold mb-4 px-2 pt-2"><i class="fa fa-map-marker-alt me-2"></i>RotaMarmara</h4>
+                <a href="#ozetBolumu" class="active"><i class="fa fa-tachometer-alt me-2"></i> Genel Bakış</a>
+                <a href="#duyuruYonetimi"><i class="fa fa-bullhorn me-2"></i> Duyuru &amp; Kampanyalar</a>
+                <a href="#turYonetimi"><i class="fa fa-suitcase-rolling me-2"></i> Tur Paketleri</a>
+                <a href="#mesajYonetimi"><i class="fa fa-envelope me-2"></i> Gelen Mesajlar</a>
+                <hr class="bg-light">
+                <a href="../index.html"><i class="fa fa-external-link-alt me-2"></i> Siteyi Görüntüle</a>
+                <a href="#" id="cikisBtn" class="text-warning"><i class="fa fa-sign-out-alt me-2"></i> Güvenli Çıkış</a>
+            </div>
+
+            <!-- Sağ Ana İçerik -->
+            <div class="col-md-9 col-lg-10 p-4">
+                <div class="d-flex justify-content-between align-items-center mb-4 pb-2 border-bottom">
+                    <h2 class="mb-0">Yönetim Paneli</h2>
+                    <span class="badge bg-primary px-3 py-2">Hoş Geldiniz, Burak Uçar (Yönetici)</span>
+                </div>
+
+                <!-- Özet Kartlar -->
+                <div id="ozetBolumu" class="row g-3 mb-4">
+                    <div class="col-md-3">
+                        <div class="card stat-card shadow-sm p-3">
+                            <small class="text-muted">Aktif Tur Sayısı</small>
+                            <h3 class="mb-0 fw-bold text-primary">9 Tur</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card stat-card shadow-sm p-3">
+                            <small class="text-muted">Yayındaki Duyurular</small>
+                            <h3 class="mb-0 fw-bold text-primary" id="toplamDuyuruSayisi">3 Duyuru</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card stat-card shadow-sm p-3">
+                            <small class="text-muted">Bekleyen Mesaj / Talep</small>
+                            <h3 class="mb-0 fw-bold text-primary" id="bekleyenMesajSayisi">2 Mesaj</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card stat-card shadow-sm p-3">
+                            <small class="text-muted">Aylık Rezervasyon</small>
+                            <h3 class="mb-0 fw-bold text-success">142 Kişi</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1. Duyuru Ekleme ve Listeleme -->
+                <div id="duyuruYonetimi" class="card shadow-sm border-0 mb-4">
+                    <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0 fw-bold text-primary"><i class="fa fa-bullhorn me-2"></i>Duyuru &amp; Kampanya Yönetimi</h5>
+                    </div>
+                    <div class="card-body">
+                        <form id="yeniDuyuruFormu" class="row g-2 mb-4">
+                            <div class="col-md-3">
+                                <input type="text" id="duyuruTarih" class="form-control" placeholder="Tarih (Örn: 18 Kasım 2026)" required>
+                            </div>
+                            <div class="col-md-4">
+                                <input type="text" id="duyuruBaslik" class="form-control" placeholder="Duyuru Başlığı" required>
+                            </div>
+                            <div class="col-md-3">
+                                <input type="text" id="duyuruOzet" class="form-control" placeholder="Kısa Açıklama" required>
+                            </div>
+                            <div class="col-md-2">
+                                <button type="submit" class="btn btn-primary w-100"><i class="fa fa-plus me-1"></i> Ekle</button>
+                            </div>
+                        </form>
+
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Tarih</th>
+                                        <th>Duyuru Başlığı</th>
+                                        <th>Kısa Açıklama</th>
+                                        <th class="text-end">İşlem</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="duyuruTablosu">
+                                    <tr>
+                                        <td><span class="badge bg-primary">18 Kasım 2026</span></td>
+                                        <td class="fw-bold">2027 Erken Rezervasyon Kampanyası Başladı!</td>
+                                        <td>Yurt içi ve yurt dışı kültür turlarında %35'e varan indirimler.</td>
+                                        <td class="text-end"><button type="button" class="btn btn-sm btn-danger" onclick="satirSil(this)"><i class="fa fa-trash"></i> Sil</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="badge bg-primary">12 Kasım 2026</span></td>
+                                        <td class="fw-bold">Schengen Vize Randevularında Hızlı Başvuru Desteği</td>
+                                        <td>Avrupa turlarımıza katılacak misafirlerimiz için evrak kontrolü.</td>
+                                        <td class="text-end"><button type="button" class="btn btn-sm btn-danger" onclick="satirSil(this)"><i class="fa fa-trash"></i> Sil</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="badge bg-primary">05 Kasım 2026</span></td>
+                                        <td class="fw-bold">Kocaeli Üniversitesi Öğrencilerine Özel %20 İndirim</td>
+                                        <td>KOÜ öğrenci ve personeline özel hafta sonu tur indirimi.</td>
+                                        <td class="text-end"><button type="button" class="btn btn-sm btn-danger" onclick="satirSil(this)"><i class="fa fa-trash"></i> Sil</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Tur Paketleri Fiyat & Kontenjan Yönetimi -->
+                <div id="turYonetimi" class="card shadow-sm border-0 mb-4">
+                    <div class="card-header bg-white py-3">
+                        <h5 class="mb-0 fw-bold text-primary"><i class="fa fa-suitcase-rolling me-2"></i>Tur Paketleri Fiyat &amp; Kontenjan Durumu</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-bordered align-middle">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Tur Adı</th>
+                                        <th>Kategori</th>
+                                        <th>Kişi Başı Ücret</th>
+                                        <th>Kalan Kontenjan</th>
+                                        <th>Durum</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="fw-bold">Kapadokya Balon &amp; Kültür Turu</td>
+                                        <td>Yurt İçi Kültür</td>
+                                        <td>8.450 ₺</td>
+                                        <td>14 Kişi</td>
+                                        <td><span class="badge bg-success">Satışta</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Büyük Balkanlar Ekspres Turu</td>
+                                        <td>Yurt Dışı Vizesiz</td>
+                                        <td>19.900 ₺</td>
+                                        <td>8 Kişi</td>
+                                        <td><span class="badge bg-success">Satışta</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Doğu Karadeniz &amp; Yaylalar Turu</td>
+                                        <td>Doğa &amp; Yayla</td>
+                                        <td>10.250 ₺</td>
+                                        <td>3 Kişi</td>
+                                        <td><span class="badge bg-warning text-dark">Son Koltuklar</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Gelen İletişim & Şikayet/Öneri Mesajları -->
+                <div id="mesajYonetimi" class="card shadow-sm border-0">
+                    <div class="card-header bg-white py-3">
+                        <h5 class="mb-0 fw-bold text-primary"><i class="fa fa-envelope me-2"></i>Gelen İletişim &amp; Şikayet / Öneri Bildirimleri</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Gönderen</th>
+                                        <th>Tür</th>
+                                        <th>Mesaj İçeriği</th>
+                                        <th>Durum</th>
+                                        <th class="text-end">İşlem</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Ahmet Yılmaz</strong><br><small class="text-muted">0532 111 22 33</small></td>
+                                        <td><span class="badge bg-info text-dark">Tur Bilgi</span></td>
+                                        <td>Aralık ayı Kapadokya turu için 4 kişilik aile odası fiyat bilgisi rica ediyorum.</td>
+                                        <td><span class="badge bg-warning text-dark durum-rozet">Bekliyor</span></td>
+                                        <td class="text-end"><button type="button" class="btn btn-sm btn-success" onclick="mesajCozuldu(this)"><i class="fa fa-check"></i> Yanıtlandı</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Elif Demir</strong><br><small class="text-muted">elif@ornek.com</small></td>
+                                        <td><span class="badge bg-secondary">Öneri / Teşekkür</span></td>
+                                        <td>Geçen hafta katıldığımız Balkanlar turundaki rehberimiz Mehmet Bey'e ilgisinden dolayı teşekkür ederiz.</td>
+                                        <td><span class="badge bg-warning text-dark durum-rozet">Bekliyor</span></td>
+                                        <td class="text-end"><button type="button" class="btn btn-sm btn-success" onclick="mesajCozuldu(this)"><i class="fa fa-check"></i> Okundu</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function girisYap() {
+            const user = document.getElementById('adminUser').value.trim();
+            const pass = document.getElementById('adminPass').value.trim();
+
+            if (user === 'admin' && pass === '12345') {
+                document.getElementById('loginHata').style.display = 'none';
+                document.getElementById('loginEkrani').style.display = 'none';
+                document.getElementById('dashboardEkrani').style.display = 'block';
+            } else {
+                document.getElementById('loginHata').style.display = 'block';
+            }
+        }
+
+        document.getElementById('girisButonu').addEventListener('click', girisYap);
+        document.getElementById('adminLoginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            girisYap();
+        });
+
+        // Çıkış Butonu
+        document.getElementById('cikisBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById('dashboardEkrani').style.display = 'none';
+            document.getElementById('loginEkrani').style.display = 'flex';
+        });
+
+        // Yeni Duyuru Ekleme
+        document.getElementById('yeniDuyuruFormu').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const tarih = document.getElementById('duyuruTarih').value;
+            const baslik = document.getElementById('duyuruBaslik').value;
+            const ozet = document.getElementById('duyuruOzet').value;
+
+            const tablo = document.getElementById('duyuruTablosu');
+            const yeniSatir = document.createElement('tr');
+            yeniSatir.innerHTML = `
+                <td><span class="badge bg-primary">${tarih}</span></td>
+                <td class="fw-bold">${baslik}</td>
+                <td>${ozet}</td>
+                <td class="text-end"><button type="button" class="btn btn-sm btn-danger" onclick="satirSil(this)"><i class="fa fa-trash"></i> Sil</button></td>
+            `;
+            tablo.prepend(yeniSatir);
+            this.reset();
+            guncelleDuyuruSayisi();
+        });
+
+        // Duyuru Satırı Silme
+        function satirSil(btn) {
+            btn.closest('tr').remove();
+            guncelleDuyuruSayisi();
+        }
+
+        function guncelleDuyuruSayisi() {
+            const adet = document.getElementById('duyuruTablosu').rows.length;
+            document.getElementById('toplamDuyuruSayisi').textContent = adet + ' Duyuru';
+        }
+
+        // Mesaj Durumu Güncelleme
+        function mesajCozuldu(btn) {
+            const satir = btn.closest('tr');
+            const rozet = satir.querySelector('.durum-rozet');
+            rozet.className = 'badge bg-success durum-rozet';
+            rozet.textContent = 'Tamamlandı';
+            btn.disabled = true;
+        }
+    </script>
+</body>
+</html>

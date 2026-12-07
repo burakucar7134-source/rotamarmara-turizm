@@ -1,273 +1,318 @@
-# RotaMarmara Turizm — Kurumsal Tur Sitesi
+<div align="center">
 
-<p align="center">
-  <img src="tourism-website-template.jpg" alt="RotaMarmara Turizm proje görseli" width="900">
+# RotaMarmara Turizm
+
+### Turizm ve seyahat acentası için çok sayfalı web arayüzü
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Bootstrap-5.0-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap 5">
+  <img src="https://img.shields.io/badge/Chart.js-Grafikler-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js">
 </p>
 
-RotaMarmara Turizm için geliştirilen; yurt içi turlar, yurt dışı rotalar, özel turlar, kurumsal organizasyonlar, vize danışmanlığı ve tur ön rezervasyonu özelliklerini içeren responsive web projesidir. Proje, HTML/CSS/Bootstrap tabanlı statik bir turizm sitesi olarak tasarlanmıştır.
+<p>
+  <strong>RotaMarmara Turizm</strong>; tur paketlerini, seyahat hizmetlerini, kampanya ve duyuruları tanıtmak için geliştirilmiş statik web projesidir.
+</p>
 
-> **Demo:** GitHub Pages için `Settings > Pages > Deploy from a branch` seçeneğiyle `main` branch'i yayınlanabilir.
+</div>
+
+---
 
 ## İçindekiler
 
-- [Proje Özeti](#proje-özeti)
-- [Özellikler](#özellikler)
-- [Sayfa Listesi](#sayfa-listesi)
-- [Teknolojiler](#teknolojiler)
-- [Görsel ve Mimari Diyagramları](#görsel-ve-mimari-diyagramları)
-- [Kurulum](#kurulum)
-- [Proje Yapısı](#proje-yapısı)
-- [Genel Proje Gereksinimleri](#genel-proje-gereksinimleri)
-- [Katkıda Bulunma](#katkıda-bulunma)
-- [Lisans](#lisans)
+- [Proje Hakkında](#proje-hakkinda)
+- [Proje Görselleri](#proje-gorselleri)
+- [Öne Çıkan Özellikler](#one-cikan-ozellikler)
+- [Kullanılan Teknolojiler](#kullanilan-teknolojiler)
+- [Sistem Mimarisi](#sistem-mimarisi)
+- [Sayfa ve Navigasyon Akışı](#sayfa-ve-navigasyon-akisi)
+- [Form İşleyişi](#form-isleyisi)
+- [Yönetim Paneli Akışı](#yonetim-paneli-akisi)
+- [Proje Dosya Yapısı](#proje-dosya-yapisi)
+- [Kurulum ve Çalıştırma](#kurulum-ve-calistirma)
+- [Demo Yönetim Paneli](#demo-yonetim-paneli)
+- [Bilinen Sınırlamalar](#bilinen-sinirlamalar)
+- [Geliştirme Yol Haritası](#gelistirme-yol-haritasi)
+- [Lisans ve Atıflar](#lisans-ve-atiflar)
+- [Geliştirici](#gelistirici)
 
-## Proje Özeti
+---
 
-RotaMarmara Turizm; Kocaeli ve Marmara Bölgesi odaklı olarak kültür, doğa, gemi ve vizesiz yurt dışı tur hizmetleri sunan bir seyahat acentesi örneği olarak hazırlanmıştır.
+## Proje Hakkında
 
-Öne çıkan işlevler:
+RotaMarmara Turizm, Kocaeli ve Marmara Bölgesi odağında kurgulanmış örnek bir seyahat acentası web sitesidir. Kullanıcıların tur seçeneklerini inceleyebilmesi, hizmet birimleri hakkında bilgi alabilmesi, duyuruları görüntüleyebilmesi ve iletişim/ön rezervasyon formlarını deneyebilmesi amaçlanmıştır.
 
-- Yurt içi ve yurt dışı tur katalogları
-- Tur detay sayfaları
-- Ön rezervasyon formu
-- Hızlı tur arama alanı
-- Duyuru ve kampanya yönetimi için arayüz sayfaları
-- Kurumsal, müşteri ilişkileri ve vize birimi tanıtımları
-- İletişim, misyon-vizyon ve istatistik sayfaları
-- Mobil, tablet ve masaüstü uyumlu responsive yapı
+Proje, **HTML5, CSS3 ve JavaScript ile hazırlanmış bir frontend prototipidir.** Gerçek bir sunucu, API veya veritabanı bağlantısı içermez. Bu nedenle rezervasyon ve iletişim işlemleri gerçek kayıt oluşturmaz; arayüz etkileşimini göstermek amacıyla hazırlanmıştır.
 
-## Özellikler
+## Proje Görselleri
 
-### Kullanıcı Arayüzü
+Aşağıdaki görseller proje içerisinde kullanılan turizm ve destinasyon görsellerinden seçilmiştir. Bunlar tarayıcı ekran görüntüsü değil, projenin `img/` klasöründe bulunan görsel varlıklardır.
 
-- Bootstrap 5 uyumlu responsive tasarım
-- Ana sayfa tur vitrini ve slider alanı
-- Tur, paket, destinasyon ve rehber kartları
-- Duyuru açılır pencereleri (modal)
-- Misafir yorumları ve kampanya bölümü
-- E-bülten kayıt alanı
-- Bootstrap ve Font Awesome ikon desteği
-- Owl Carousel, Lightbox ve Bootstrap bileşenleri
+<p align="center">
+  <img src="img/carousel-2.jpg" alt="Doğa yürüyüşü ve turizm görseli" width="32%">
+  <img src="img/explore-tour-1.jpg" alt="Destinasyon ve gezi görseli" width="32%">
+  <img src="img/packages-1.jpg" alt="Tatil ve tur paketi görseli" width="32%">
+</p>
 
-### Turizm İçeriği
+<p align="center">
+  <img src="img/destination-1.jpg" alt="Şehir destinasyonu" width="32%">
+  <img src="img/gallery-1.jpg" alt="Şehir ve gezi galerisi" width="32%">
+  <img src="img/carousel-3.jpg" alt="Seyahat deneyimi" width="32%">
+</p>
 
-- Kapadokya kültür turu
-- Büyük Balkanlar Ekspres turu
-- Doğu Karadeniz ve yayla turu
-- GAP ve Mezopotamya rotaları
-- Gemi/cruise ve özel tur seçenekleri
-- Vize ve pasaport danışmanlığı
-- Kurumsal organizasyon ve MICE hizmetleri
+## Öne Çıkan Özellikler
 
-### Form ve Etkileşim
+- Çok sayfalı kurumsal turizm sitesi ve ana sayfa tanıtım alanları.
+- Yurt içi, yurt dışı ve özel tur kategorileri.
+- Tur detayları ve seyahat hizmetlerinin tanıtımı.
+- Vize, kurumsal organizasyon (MICE) ve müşteri ilişkileri birim sayfaları.
+- Duyuru ve kampanya içerikleri.
+- Hızlı ön rezervasyon ve iletişim formu arayüzleri.
+- Chart.js kullanılarak hazırlanmış örnek istatistik grafikleri.
+- Duyuru ekleme/silme ve gelen mesaj durumunu değiştirme etkileşimleri bulunan demo yönetim paneli.
+- Kampanya kataloğu ve vize evrak listesi gibi PDF dokümanları.
+- Bootstrap 5 tabanlı, farklı ekran boyutlarına uyum sağlayan sayfa düzeni.
 
-- Tur ön kayıt formu
-- Katılımcı sayısı ve kalkış noktası seçimi
-- Hızlı tur arama
-- E-posta abonelik alanı
-- İletişim ve öneri formu alanları
+## Kullanılan Teknolojiler
 
-> Formlar mevcut sürümde statik arayüz örnekleridir; gerçek rezervasyon, veri saklama veya bildirim sistemi için backend/API entegrasyonu gerekir.
-
-## Sayfa Listesi
-
-| Sayfa | Açıklama |
+| Teknoloji / Kütüphane | Projedeki Kullanımı |
 |---|---|
-| `index.html` | Ana sayfa, öne çıkan turlar, rezervasyon ve duyurular |
-| `hakkimizda.html` | Kurumsal hakkında bilgileri |
-| `misyon-vizyon.html` | Misyon, vizyon ve değerler |
-| `yurt-ici-turlar.html` | Yurt içi kültür ve doğa turları |
-| `yurt-disi-turlar.html` | Vizesiz ve yurt dışı tur seçenekleri |
-| `ozel-turlar.html` | Gemi, doğa ve özel organizasyonlar |
-| `tur-detay.html` | Seçilen tur için detay sayfası |
-| `birim-vize.html` | Vize ve pasaport danışmanlık birimi |
-| `birim-kurumsal.html` | Kurumsal organizasyon birimi |
-| `birim-musteri.html` | Müşteri ilişkileri ve rehberlik birimi |
-| `istatistikler.html` | Kurumsal istatistikler |
-| `duyurular.html` | Kampanya ve duyurular |
-| `iletisim.html` | İletişim ve konum bilgileri |
-| `gallery.html` | Görsel galeri |
-| `about.html` | İngilizce şablon sayfası |
-| `404.html` | Bulunamayan sayfa şablonu |
+| HTML5 | Sayfa iskeleti ve içerik |
+| CSS3 | Görsel tasarım ve stil düzenlemeleri |
+| JavaScript | Menü, arama, form ve yönetim paneli etkileşimleri |
+| Bootstrap 5 | Grid sistemi, hazır bileşenler ve responsive tasarım |
+| jQuery 3.6.4 | Tema ve arayüz yardımcı işlemleri |
+| Font Awesome 5 | İkonlar |
+| Bootstrap Icons | İkonlar |
+| Owl Carousel | Kaydırılabilir içerikler |
+| Lightbox | Görsellerin büyütülerek görüntülenmesi |
+| Chart.js | İstatistik grafikleri |
+| Easing / Waypoints | Kaydırma ve animasyon yardımcıları |
 
-## Teknolojiler
+Bazı kütüphaneler proje içindeki `lib/` klasöründen yüklenirken Bootstrap JavaScript, jQuery, Chart.js, ikonlar ve Google Fonts gibi bazı kaynaklar CDN üzerinden alınır. CDN kaynaklarının yüklenebilmesi için internet bağlantısı gerekir.
 
-- HTML5
-- CSS3
-- Bootstrap 5
-- JavaScript
-- jQuery
-- Bootstrap Icons
-- Font Awesome
-- Owl Carousel
-- Lightbox
-- Google Fonts
+## Sistem Mimarisi
 
-## Görsel ve Mimari Diyagramları
-
-### 1. Kullanıcı Akışı
+Proje istemci tarafında çalışan statik bir web uygulaması olarak düzenlenmiştir. Aşağıdaki şema, kullanılan temel katmanları ve mevcut prototipin sınırlarını gösterir.
 
 ```mermaid
-flowchart LR
-    A[Ziyaretçi] --> B[Ana Sayfa]
-    B --> C{Hizmet Seçimi}
-    C --> D[Yurt İçi Turlar]
-    C --> E[Yurt Dışı Turlar]
-    C --> F[Özel Turlar]
-    C --> G[Vize / Kurumsal Birimler]
-    D --> H[Tur Detay]
-    E --> H
-    F --> H
-    H --> I[Ön Rezervasyon]
-    I --> J[Bilgi Talebi Oluşturma]
-    J --> K[Danışman Bilgilendirmesi]
+flowchart TB
+    A[Ziyaretçi / Tarayıcı] --> B[HTML Sayfaları]
+    B --> C[CSS ve Bootstrap]
+    B --> D[JavaScript Etkileşimleri]
+    B --> E[Proje Görselleri ve PDF Dosyaları]
+    D --> F[Form Onay Mesajları]
+    D --> G[Demo Yönetim Paneli]
+    D --> H[Chart.js Örnek Grafikleri]
+    C --> I[CDN ve Yerel Kütüphaneler]
+    D -.-> J[Backend / API / Veritabanı bulunmuyor]
 ```
 
-### 2. Sistem Mimari Yapısı
+> **Mimari not:** Formlar, yönetim paneli ve grafikler mevcut durumda frontend içinde örneklenmiştir. Backend, REST API, gerçek kullanıcı oturumu veya veritabanı entegrasyonu bulunmamaktadır.
+
+## Sayfa ve Navigasyon Akışı
+
+Ana sayfadan kullanıcıların erişebildiği temel sayfa grupları aşağıdaki diyagramda özetlenmiştir.
 
 ```mermaid
 flowchart TD
-    Browser[Tarayıcı] --> HTML[HTML Sayfaları]
-    Browser --> Bootstrap[Bootstrap / CSS]
-    Browser --> JS[JavaScript / jQuery]
-    JS --> Carousel[Slider ve Carousel]
-    JS --> Modal[Duyuru Modalları]
-    JS --> Form[Arama ve Rezervasyon Formları]
-    HTML --> Assets[img / lib / css / dosyalar]
-    Form -. Backend yok .-> FutureAPI[Gelecek API/Veritabanı]
+    A[Ana Sayfa - index.html] --> B[Kurumsal]
+    A --> C[Turlar]
+    A --> D[Hizmet Birimleri]
+    A --> E[Bilgi ve İletişim]
+    A --> F[Yönetim Paneli]
+
+    B --> B1[Hakkımızda]
+    B --> B2[Misyon ve Vizyon]
+
+    C --> C1[Yurt İçi Turlar]
+    C --> C2[Yurt Dışı Turlar]
+    C --> C3[Özel Turlar]
+    C --> C4[Tur Detayı]
+
+    D --> D1[Vize Birimi]
+    D --> D2[Kurumsal / MICE]
+    D --> D3[Müşteri İlişkileri]
+
+    E --> E1[Duyurular ve Kampanyalar]
+    E --> E2[İstatistikler]
+    E --> E3[İletişim]
+
+    F --> F1[admin/index.html]
 ```
 
-### 3. Sayfa İlişki Haritası
+### Ana proje sayfaları
+
+| Dosya | Açıklama |
+|---|---|
+| `index.html` | Ana sayfa, öne çıkan turlar, hızlı arama, ön rezervasyon ve duyurular |
+| `hakkimizda.html` | Kurumsal tanıtım |
+| `misyon-vizyon.html` | Misyon ve vizyon |
+| `yurt-ici-turlar.html` | Yurt içi tur kategorisi |
+| `yurt-disi-turlar.html` | Yurt dışı tur kategorisi |
+| `ozel-turlar.html` | Özel tur içerikleri |
+| `tur-detay.html` | Tur detay sayfası |
+| `birim-vize.html` | Vize ve pasaport hizmetleri |
+| `birim-kurumsal.html` | Kurumsal organizasyon / MICE hizmetleri |
+| `birim-musteri.html` | Müşteri ilişkileri ve rehberlik |
+| `duyurular.html` | Duyuru ve kampanyalar |
+| `istatistikler.html` | Örnek istatistik verileri ve grafikler |
+| `iletisim.html` | İletişim, talep, öneri ve şikâyet formu |
+| `admin/index.html` | Demo yönetim paneli |
+
+Arşivde ayrıca orijinal Travela şablonundan gelen `about.html`, `blog.html`, `booking.html`, `contact.html`, `destination.html`, `gallery.html`, `guides.html`, `packages.html`, `services.html`, `testimonial.html`, `tour.html` ve `404.html` sayfaları bulunmaktadır. Bu sayfalar RotaMarmara'ya özel sayfalardan ayrı olarak değerlendirilmelidir; bazıları şablonun örnek içeriklerini barındırabilir.
+
+## Form İşleyişi
+
+Ana sayfadaki hızlı ön rezervasyon ve iletişim sayfasındaki mesaj formu, mevcut sürümde yalnızca istemci tarafında etkileşim sağlar.
 
 ```mermaid
-graph TD
-    index[index.html] --> about[hakkimizda.html]
-    index --> mission[misyon-vizyon.html]
-    index --> domestic[yurt-ici-turlar.html]
-    index --> abroad[yurt-disi-turlar.html]
-    index --> special[ozel-turlar.html]
-    domestic --> detail[tur-detay.html]
-    abroad --> detail
-    special --> detail
-    detail --> booking[Ön Rezervasyon]
-    index --> stats[istatistikler.html]
-    index --> news[duyurular.html]
-    index --> contact[iletisim.html]
+flowchart TD
+    A[Kullanıcı formu doldurur] --> B[Gönder butonuna basar]
+    B --> C[JavaScript submit olayını yakalar]
+    C --> D[Sayfanın varsayılan gönderimi engellenir]
+    D --> E[Arayüzde onay mesajı gösterilir]
+    E --> F[Form alanları temizlenir]
+    F --> G[İşlem tamamlanır - sunucuya kayıt yapılmaz]
 ```
 
-## Kurulum
+Bu akış gerçek rezervasyon veya mesaj iletimi anlamına gelmez. Form verileri bir API'ye gönderilmez ve kalıcı olarak saklanmaz.
 
-Bu proje herhangi bir paket yöneticisi veya derleme işlemi gerektirmeden çalışır.
+## Yönetim Paneli Akışı
 
-### Seçenek 1 — Doğrudan Açma
+`admin/index.html` dosyasında demo giriş ekranı ve giriş sonrasında görünen bir yönetim paneli arayüzü bulunmaktadır.
 
-1. Depoyu klonlayın:
+```mermaid
+flowchart TD
+    A[Admin giriş ekranı] --> B[Kullanıcı adı ve şifre girilir]
+    B --> C{Bilgiler demo değerlerle eşleşiyor mu?}
+    C -- Evet --> D[Dashboard açılır]
+    C -- Hayır --> E[Hata mesajı gösterilir]
+    D --> F[Duyuru ekleme / silme]
+    D --> G[Mesaj durumunu güncelleme]
+    F --> H[DOM tablosu güncellenir]
+    G --> H
+    H --> I[Sayfa yenilenirse değişiklikler kaybolur]
+```
+
+Paneldeki işlemler sayfa üzerindeki HTML elemanlarını JavaScript ile değiştirir. Veriler backend veya veritabanına kaydedilmediği için kalıcı değildir.
+
+## Proje Dosya Yapısı
+
+```text
+travela-v1.0.0/
+├── index.html
+├── hakkimizda.html
+├── misyon-vizyon.html
+├── yurt-ici-turlar.html
+├── yurt-disi-turlar.html
+├── ozel-turlar.html
+├── tur-detay.html
+├── birim-vize.html
+├── birim-kurumsal.html
+├── birim-musteri.html
+├── duyurular.html
+├── istatistikler.html
+├── iletisim.html
+├── admin/
+│   └── index.html
+├── css/
+│   ├── bootstrap.min.css
+│   └── style.css
+├── js/
+│   └── main.js
+├── img/                 # Tur, destinasyon ve arayüz görselleri
+├── lib/                 # Easing, Lightbox, Owl Carousel ve Waypoints
+├── dosyalar/            # Kampanya kataloğu ve vize evrak PDF'leri
+├── scss/                # Bootstrap SCSS kaynakları
+├── README.md
+├── LICENSE.txt          # Travela şablon lisans bilgisi
+└── READ-ME.txt          # Şablon hakkında orijinal bilgi dosyası
+```
+
+## Kurulum ve Çalıştırma
+
+Proje statik HTML/CSS/JavaScript dosyalarından oluştuğu için Node.js, `npm install` veya derleme adımı gerektirmez.
+
+### 1. Depoyu klonlayın
 
 ```bash
-git clone https://github.com/burakucar7134-source/rotamarmara-turizm.git
+git clone https://github.com/KULLANICI-ADI/REPO-ADI.git
 ```
 
-2. Proje klasörüne girin:
+`KULLANICI-ADI` ve `REPO-ADI` alanlarını kendi GitHub kullanıcı adınız ve depo adınızla değiştirin.
+
+### 2. Proje klasörüne girin
 
 ```bash
-cd rotamarmara-turizm
+cd REPO-ADI/travela-v1.0.0
 ```
 
-3. `index.html` dosyasını bir tarayıcıda açın.
+### 3. Yerel sunucuyu başlatın
 
-### Seçenek 2 — VS Code Live Server
-
-1. VS Code içinde **Live Server** uzantısını yükleyin.
-2. `index.html` dosyasına sağ tıklayın.
-3. **Open with Live Server** seçeneğini çalıştırın.
-
-### Seçenek 3 — Python HTTP Sunucusu
+Python yüklüyse:
 
 ```bash
 python -m http.server 5500
 ```
 
-Tarayıcıdan `http://localhost:5500` adresine gidin.
+Ardından tarayıcıda `http://localhost:5500` adresini açın.
 
-## Proje Yapısı
+Alternatif olarak Visual Studio Code içindeki **Live Server** eklentisini kullanabilir veya `index.html` dosyasını doğrudan tarayıcıda açabilirsiniz. Yerel HTTP sunucusu kullanılması önerilir.
 
-```text
-rotamarmara-turizm/
-├── index.html                  # Ana sayfa
-├── hakkimizda.html             # Hakkımızda
-├── misyon-vizyon.html          # Misyon / vizyon
-├── yurt-ici-turlar.html        # Yurt içi tur kataloğu
-├── yurt-disi-turlar.html       # Yurt dışı tur kataloğu
-├── ozel-turlar.html            # Özel tur kataloğu
-├── tur-detay.html              # Tur detay sayfası
-├── birim-vize.html             # Vize birimi
-├── birim-kurumsal.html         # Kurumsal birim
-├── birim-musteri.html          # Müşteri ilişkileri
-├── istatistikler.html          # İstatistikler
-├── duyurular.html              # Duyurular
-├── iletisim.html               # İletişim
-├── css/                        # Bootstrap ve özel stil dosyaları
-├── js/                         # JavaScript dosyaları
-├── img/                        # Görseller
-├── lib/                        # Owl Carousel, Lightbox vb. kütüphaneler
-├── dosyalar/                   # Kampanya ve belge PDF'leri
-├── tourism-website-template.jpg # Proje önizleme görseli
-└── README.md
-```
+## Demo Yönetim Paneli
 
-## Genel Proje Gereksinimleri
+Yönetim paneline `admin/index.html` adresinden ulaşılabilir.
 
-Bu README, projenin aşağıdaki değerlendirme beklentilerini karşılamasına yardımcı olmayı hedefler:
+| Alan | Demo değeri |
+|---|---|
+| Kullanıcı adı | `admin` |
+| Şifre | `12345` |
 
-- Mobil ve masaüstü uyumlu kullanıcı arayüzü
-- Anlaşılır menü, gezinme ve sayfa hiyerarşisi
-- Tur, destinasyon, paket ve birim içerikleri
-- Geliştirilmiş rezervasyon ve iletişim form alanları
-- Görsel zenginlik ve carousel/slayt bileşenleri
-- Kurumsal kimlik ve Marka tutarlılığı
-- Genel, servis, kullanım ve lisans bilgilerinin belgelenmesi
-- Kullanıcı akışı ve sistem mimarisinin diyagramlarla anlatılması
-- Gelecek geliştirmeler için backend entegrasyonu hazırlığı
+> **Güvenlik uyarısı:** Bu giriş bilgileri JavaScript kaynak kodunda açık şekilde tanımlanmıştır. Gerçek kimlik doğrulama değildir. Panel yalnızca arayüz gösterimi ve eğitim/demonstrasyon amacıyla kullanılmalıdır. Gerçek bir sistemde bu haliyle internete açılmamalıdır.
 
-### Önerilen Geliştirmeler
+## Bilinen Sınırlamalar
 
-- Gerçek rezervasyon backend'inin eklenmesi
-- Veritabanı ile tur ve kampanya yönetimi
-- Yönetici panelinin işlevsel hale getirilmesi
-- Kullanıcı oturumu ve yetkilendirme
-- İletişim/veri doğrulama ve KVKK onayı
-- Gerçek Google Maps ve iletişim bilgilerinin kullanılması
-- SEO meta etiketlerinin tüm sayfalara eklenmesi
-- Altı tamamlanan sayfalarda Türkçe dil tutarlılığı
-- Formlar için e-posta veya API entegrasyonu
+- Rezervasyon ve iletişim formları herhangi bir sunucuya veri göndermez; yalnızca arayüzde onay mesajı gösterir.
+- E-bülten alanı gerçek bir abonelik kaydı oluşturmaz.
+- Yönetim panelindeki duyuru ekleme/silme ve mesaj durumunu değiştirme işlemleri yalnızca sayfa belleğinde/DOM üzerinde gerçekleşir; yenileme sonrasında kaybolur.
+- Yönetim paneli kullanıcı adı ve şifresi istemci tarafında açık metin olarak bulunmaktadır.
+- İstatistik sayfasındaki grafikler sabit/örnek verilerle oluşturulur; canlı veri kaynağına bağlı değildir.
+- Bazı sayfa ve kütüphaneler CDN üzerinden çağrıldığı için bu kaynakların yüklenmesi internet bağlantısına bağlıdır.
+- Arşivde orijinal Travela şablonundan kalan örnek sayfalar da yer almaktadır; yayımlamadan önce bu sayfalar gözden geçirilmelidir.
 
-## Katkıda Bulunma
+## Geliştirme Yol Haritası
 
-1. Bu depoyu fork edin.
-2. Yeni bir özellik dalı oluşturun:
+Projeyi gerçek bir turizm platformuna dönüştürmek için aşağıdaki geliştirmeler yapılabilir:
 
-```bash
-git checkout -b feature/yeni-ozellik
-```
+- [ ] Güvenli backend ve kullanıcı kimlik doğrulama altyapısı eklemek.
+- [ ] Tur, duyuru, rezervasyon ve iletişim kayıtları için veritabanı oluşturmak.
+- [ ] Formları backend API'lerine bağlamak ve sunucu taraflı doğrulama eklemek.
+- [ ] Yönetim panelindeki işlemleri kalıcı hale getirmek.
+- [ ] Yönetici ve içerik editörü gibi kullanıcı rolleri tanımlamak.
+- [ ] İstatistik grafiklerini gerçek veri kaynaklarından beslemek.
+- [ ] Orijinal şablondan kalan kullanılmayan örnek sayfaları temizlemek veya uyarlamak.
+- [ ] Mobil görünüm, erişilebilirlik, performans ve bağlantı kontrolleri yapmak.
 
-3. Değişikliklerinizi commit edin:
+## Lisans ve Atıflar
 
-```bash
-git commit -m "Yeni özellik eklendi"
-```
+Projenin temel tasarımı, **HTML Codex** tarafından yayımlanan **Travela – Free Tourism Website Template** çalışmasından uyarlanmıştır. Arşivde bulunan `LICENSE.txt` dosyasına göre şablon **Creative Commons Attribution 4.0 International (CC BY 4.0)** lisansı kapsamındadır. Şablonun atıf/credit bağlantısının korunması gerekir; atıf kaldırma için ayrıca lisans alınması gerektiği belirtilmiştir.
 
-4. Dalınızı GitHub'a gönderin:
+- Şablon: [Travela – Tourism Website Template](https://htmlcodex.com/tourism-website-template)
+- Şablon sağlayıcısı: [HTML Codex](https://htmlcodex.com/)
+- Lisans bilgisi: Depodaki [`LICENSE.txt`](LICENSE.txt) ve [`READ-ME.txt`](READ-ME.txt) dosyaları
 
-```bash
-git push origin feature/yeni-ozellik
-```
+Proje içinde kullanılan diğer görsel ve üçüncü taraf kaynakların lisansları ayrıca kontrol edilmelidir.
 
-5. Pull Request açın.
+## Geliştirici
 
-## Lisans
-
-Bu proje, HTML Codex Travela turizm şablonunu temel almaktadır. Şablon lisans bilgileri için `LICENSE.txt` ve `READ-ME.txt` dosyalarını inceleyebilirsiniz.
+**Burak Uçar**  
+RotaMarmara Turizm Web Projesi
 
 ---
 
-**RotaMarmara Turizm** · Marmara'dan Dünyaya Güvenli Seyahat
+<div align="center">
+  <sub>Bu çalışma eğitim ve proje sunumu amacıyla hazırlanmış bir frontend prototipidir.</sub>
+</div>
